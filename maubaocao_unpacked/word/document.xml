@@ -1,0 +1,4381 @@
+<?xml version="1.0" encoding="UTF-8"?><w:document xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 w15 w16se w16cid wp14">
+  <w:body>
+    <w:p w:rsidR="0043140A" w:rsidRPr="00ED76A9" w:rsidRDefault="0043140A" w:rsidP="00133D7C">
+      <w:pPr>
+        <w:spacing w:line="360" w:lineRule="auto"/>
+        <w:jc w:val="center"/>
+        <w:outlineLvl w:val="0"/>
+        <w:rPr>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+          <w:lang w:val="vi-VN"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+          <w:lang w:val="vi-VN"/>
+        </w:rPr>
+        <w:t>TRƯỜNG ĐẠI HỌC CÔNG NGHỆ ĐÔNG Á</w:t>
+      </w:r>
+    </w:p>
+    <w:p w:rsidR="0043140A" w:rsidRPr="0040589E" w:rsidRDefault="00D17363" w:rsidP="00133D7C">
+      <w:pPr>
+        <w:spacing w:line="360" w:lineRule="auto"/>
+        <w:jc w:val="center"/>
+        <w:outlineLvl w:val="0"/>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:noProof/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+        </w:rPr>
+        <w:pict>
+          <v:line id="Straight Connector 2" o:spid="_x0000_s1026" style="position:absolute;left:0;text-align:left;z-index:251659264;visibility:visible;mso-wrap-style:square;mso-width-percent:0;mso-height-percent:0;mso-wrap-distance-left:9pt;mso-wrap-distance-top:-1e-4mm;mso-wrap-distance-right:9pt;mso-wrap-distance-bottom:-1e-4mm;mso-position-horizontal:absolute;mso-position-horizontal-relative:text;mso-position-vertical:absolute;mso-position-vertical-relative:text;mso-width-percent:0;mso-height-percent:0;mso-width-relative:page;mso-height-relative:page" from="173.4pt,19.9pt" to="305.4pt,19.9pt" o:gfxdata="UEsDBBQABgAIAAAAIQC2gziS/gAAAOEBAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbJSRQU7DMBBF 90jcwfIWJU67QAgl6YK0S0CoHGBkTxKLZGx5TGhvj5O2G0SRWNoz/78nu9wcxkFMGNg6quQqL6RA 0s5Y6ir5vt9lD1JwBDIwOMJKHpHlpr69KfdHjyxSmriSfYz+USnWPY7AufNIadK6MEJMx9ApD/oD OlTrorhX2lFEilmcO2RdNtjC5xDF9pCuTyYBB5bi6bQ4syoJ3g9WQ0ymaiLzg5KdCXlKLjvcW893 SUOqXwnz5DrgnHtJTxOsQfEKIT7DmDSUCaxw7Rqn8787ZsmRM9e2VmPeBN4uqYvTtW7jvijg9N/y JsXecLq0q+WD6m8AAAD//wMAUEsDBBQABgAIAAAAIQA4/SH/1gAAAJQBAAALAAAAX3JlbHMvLnJl bHOkkMFqwzAMhu+DvYPRfXGawxijTi+j0GvpHsDYimMaW0Yy2fr2M4PBMnrbUb/Q94l/f/hMi1qR JVI2sOt6UJgd+ZiDgffL8ekFlFSbvV0oo4EbChzGx4f9GRdb25HMsYhqlCwG5lrLq9biZkxWOiqY 22YiTra2kYMu1l1tQD30/bPm3wwYN0x18gb45AdQl1tp5j/sFB2T0FQ7R0nTNEV3j6o9feQzro1i OWA14Fm+Q8a1a8+Bvu/d/dMb2JY5uiPbhG/ktn4cqGU/er3pcvwCAAD//wMAUEsDBBQABgAIAAAA IQCB07053wEAAKQDAAAOAAAAZHJzL2Uyb0RvYy54bWysU01v2zAMvQ/YfxB0X5wEbbYZcXpI0F2K LUCyH8DKsi1MEgVRi5N/P0r5aLfdivogSCL5xPf4vHw4OisOOpJB38jZZCqF9gpb4/tG/tw/fvoi BSXwLVj0upEnTfJh9fHDcgy1nuOAttVRMIinegyNHFIKdVWRGrQDmmDQnoMdRgeJj7Gv2ggjoztb zafTRTVibENEpYn4dnMOylXB7zqt0o+uI52EbST3lsoay/qc12q1hLqPEAajLm3AG7pwYDw/eoPa QALxO5r/oJxREQm7NFHoKuw6o3ThwGxm03/Y7AYIunBhcSjcZKL3g1XfD9soTNvIu3spPDie0S5F MP2QxBq9ZwUxinkWagxUc/7ab2Omqo5+F55Q/SLhcT2A73VpeH8KDDLLFdVfJflA4Vx87KLLIKyA OJZxnG7j0MckFF/OFp8Xd1OemrrGKqivhSFS+qbRibxppDU+KwU1HJ4o5aehvqbka4+PxtoybevF 2Miv93MmrIA911lIvHWBVSDfSwG2ZzOrFAsioTVtrs44dKK1jeIA7Ce2YYvjntuVwgIlDjCH8hXy nP26NLezARrOxSV0SbM+Q+ti10v3L1rl3TO2p228CspWKPwuts1ee30usr/8XKs/AAAA//8DAFBL AwQUAAYACAAAACEA7hKHAtsAAAAJAQAADwAAAGRycy9kb3ducmV2LnhtbEyPT0/DMAzF70h8h8hI 3JjbMSpWmk6IP3cYRWK3rDFtReOUJuvKt8eIA5z8bD89/1xsZtericbQedaQLhJQxLW3HTcaqpfH i2tQIRq2pvdMGr4owKY8PSlMbv2Rn2naxkZJCIfcaGhjHHLEULfkTFj4gVh27350Jko7NmhHc5Rw 1+MySTJ0pmO50JqB7lqqP7YHp+Hyc/eEFddvS5zur14f0mpYYaX1+dl8ewMq0hz/zPCDL+hQCtPe H9gG1UvGKhP0KGItVQxZmojY/w6wLPD/B+U3AAAA//8DAFBLAQItABQABgAIAAAAIQC2gziS/gAA AOEBAAATAAAAAAAAAAAAAAAAAAAAAABbQ29udGVudF9UeXBlc10ueG1sUEsBAi0AFAAGAAgAAAAh ADj9If/WAAAAlAEAAAsAAAAAAAAAAAAAAAAALwEAAF9yZWxzLy5yZWxzUEsBAi0AFAAGAAgAAAAh AIHTvTnfAQAApAMAAA4AAAAAAAAAAAAAAAAALgIAAGRycy9lMm9Eb2MueG1sUEsBAi0AFAAGAAgA AAAhAO4ShwLbAAAACQEAAA8AAAAAAAAAAAAAAAAAOQQAAGRycy9kb3ducmV2LnhtbFBLBQYAAAAA BAAEAPMAAABBBQAAAAA= " strokecolor="windowText"/>
+        </w:pict>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+        <w:t>KHOA CÔNG NGHỆ THÔNG TIN</w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p w:rsidR="0043140A" w:rsidRDefault="0043140A" w:rsidP="0043140A">
+      <w:pPr>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="0043140A" w:rsidRPr="00563DEE" w:rsidRDefault="0043140A" w:rsidP="0043140A">
+      <w:pPr>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="0043140A" w:rsidRPr="00A632CB" w:rsidRDefault="0043140A" w:rsidP="0043140A">
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:rPr>
+          <w:lang w:val="vi-VN"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:noProof/>
+        </w:rPr>
+        <w:drawing>
+          <wp:inline distT="0" distB="0" distL="0" distR="0">
+            <wp:extent cx="1329690" cy="1329690"/>
+            <wp:effectExtent l="0" t="0" r="3810" b="3810"/>
+            <wp:docPr id="2" name="Picture 2" descr="logo"/>
+            <wp:cNvGraphicFramePr>
+              <a:graphicFrameLocks xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" noChangeAspect="1"/>
+            </wp:cNvGraphicFramePr>
+            <a:graphic xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+              <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                <pic:pic xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+                  <pic:nvPicPr>
+                    <pic:cNvPr id="0" name="Picture 1" descr="logo"/>
+                    <pic:cNvPicPr>
+                      <a:picLocks noChangeAspect="1" noChangeArrowheads="1"/>
+                    </pic:cNvPicPr>
+                  </pic:nvPicPr>
+                  <pic:blipFill>
+                    <a:blip r:embed="rId8" cstate="print">
+                      <a:extLst>
+                        <a:ext uri="{28A0092B-C50C-407E-A947-70E740481C1C}">
+                          <a14:useLocalDpi xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main" val="0"/>
+                        </a:ext>
+                      </a:extLst>
+                    </a:blip>
+                    <a:srcRect/>
+                    <a:stretch>
+                      <a:fillRect/>
+                    </a:stretch>
+                  </pic:blipFill>
+                  <pic:spPr bwMode="auto">
+                    <a:xfrm>
+                      <a:off x="0" y="0"/>
+                      <a:ext cx="1333810" cy="1333810"/>
+                    </a:xfrm>
+                    <a:prstGeom prst="rect">
+                      <a:avLst/>
+                    </a:prstGeom>
+                    <a:noFill/>
+                    <a:ln>
+                      <a:noFill/>
+                    </a:ln>
+                  </pic:spPr>
+                </pic:pic>
+              </a:graphicData>
+            </a:graphic>
+          </wp:inline>
+        </w:drawing>
+      </w:r>
+    </w:p>
+    <w:p w:rsidR="0043140A" w:rsidRDefault="0043140A" w:rsidP="0043140A">
+      <w:pPr>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="50"/>
+          <w:szCs w:val="50"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00133D7C" w:rsidRPr="00855F97" w:rsidRDefault="00133D7C" w:rsidP="0043140A">
+      <w:pPr>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="50"/>
+          <w:szCs w:val="50"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="0043140A" w:rsidRPr="0040589E" w:rsidRDefault="0043140A" w:rsidP="00DE5471">
+      <w:pPr>
+        <w:spacing w:line="312" w:lineRule="auto"/>
+        <w:jc w:val="center"/>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="48"/>
+          <w:szCs w:val="48"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="48"/>
+          <w:szCs w:val="48"/>
+          <w:lang w:val="vi-VN"/>
+        </w:rPr>
+        <w:t>BÀI TẬP LỚN</w:t>
+      </w:r>
+    </w:p>
+    <w:p w:rsidR="00133D7C" w:rsidRPr="0040589E" w:rsidRDefault="00133D7C" w:rsidP="00133D7C">
+      <w:pPr>
+        <w:spacing w:line="360" w:lineRule="auto"/>
+        <w:ind w:left="720" w:firstLine="720"/>
+        <w:outlineLvl w:val="0"/>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="005A1DCF">
+      <w:pPr>
+        <w:spacing w:line="360" w:lineRule="auto"/>
+        <w:ind w:left="720" w:firstLine="720"/>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+        </w:rPr>
+        <w:t>HỌC PHẦN: CHUYÊN ĐỀ TỐT NGHIỆP 3</w:t>
+      </w:r>
+      
+      
+    </w:p>
+    <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="005A1DCF">
+      <w:pPr>
+        <w:spacing w:line="360" w:lineRule="auto"/>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+        </w:rPr>
+        <w:t xml:space="preserve">      </w:t>
+      <w:tab/><w:tab/><w:t>MÃ ĐỀ TÀI:</w:t></w:r>
+      
+      
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:smallCaps/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> ….</w:t>
+      </w:r>
+    </w:p>
+    <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="005A1DCF">
+      <w:pPr>
+        <w:spacing w:line="360" w:lineRule="auto"/>
+        <w:rPr>
+          <w:b/>
+          <w:i/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+        </w:rPr>
+        <w:t xml:space="preserve">                  </w:t>
+      </w:r>
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:i/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+        </w:rPr>
+        <w:t>TÊN ĐỀ TÀI</w:t>
+      </w:r>
+    </w:p>
+    <w:p w:rsidR="005A1DCF" w:rsidRPr="00DE5471" w:rsidRDefault="005A1DCF" w:rsidP="005A1DCF">
+      <w:pPr>
+        <w:spacing w:line="360" w:lineRule="auto"/>
+        <w:ind w:left="720" w:firstLine="720"/>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+        </w:rPr>
+        <w:t>LỚP TÍN CHỈ:</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> ….                </w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p w:rsidR="005A1DCF" w:rsidRPr="00D939EA" w:rsidRDefault="005A1DCF" w:rsidP="005A1DCF">
+      <w:pPr>
+        <w:rPr>
+          <w:b/>
+          <w:bCs/>
+          <w:i/>
+          <w:iCs/>
+          <w:color w:val="C00000"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="005A1DCF" w:rsidRPr="006825FA" w:rsidRDefault="005A1DCF" w:rsidP="005A1DCF">
+      <w:pPr>
+        <w:spacing w:line="360" w:lineRule="auto"/>
+        <w:rPr>
+          <w:b/>
+          <w:i/>
+          <w:iCs/>
+          <w:color w:val="C00000"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+        <w:t xml:space="preserve">   </w:t>
+      <w:tab/><w:t>Giảng viên</w:t></w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+          <w:lang w:val="vi-VN"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+      
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+        <w:t xml:space="preserve">hướng dẫn: </w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="32"/>
+          <w:szCs w:val="32"/>
+        </w:rPr>
+        <w:t>……………………..</w:t>
+      </w:r>
+      
+      
+      
+    </w:p>
+    <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="005A1DCF">
+      <w:pPr>
+        <w:spacing w:line="360" w:lineRule="auto"/>
+        <w:ind w:firstLine="720"/>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+          <w:lang w:val="vi-VN"/>
+        </w:rPr>
+        <w:t>Danh sách sinh viên thực hiện:</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+      
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+        <w:t>Nhóm……</w:t>
+      </w:r>
+      
+      
+      
+    </w:p>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblW w:w="8168" w:type="dxa"/>
+        <w:jc w:val="center"/>
+        <w:tblBorders>
+          <w:top w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:left w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:bottom w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:right w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideH w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+          <w:insideV w:val="single" w:sz="4" w:space="0" w:color="auto"/>
+        </w:tblBorders>
+        <w:tblLook w:val="0000" w:firstRow="0" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:noHBand="0" w:noVBand="0"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="563"/>
+        <w:gridCol w:w="2071"/>
+        <w:gridCol w:w="3211"/>
+        <w:gridCol w:w="2323"/>
+      </w:tblGrid>
+      <w:tr w:rsidR="0040589E" w:rsidRPr="0040589E" w:rsidTr="00184E21">
+        <w:trPr>
+          <w:trHeight w:val="561"/>
+          <w:jc w:val="center"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="563" w:type="dxa"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="00184E21">
+            <w:pPr>
+              <w:spacing w:line="276" w:lineRule="auto"/>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+              <w:t>TT</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2071" w:type="dxa"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="00184E21">
+            <w:pPr>
+              <w:spacing w:line="276" w:lineRule="auto"/>
+              <w:jc w:val="center"/>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+            </w:pPr>
+            
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+              <w:t>Mã sinh viên</w:t>
+            </w:r>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3211" w:type="dxa"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="00184E21">
+            <w:pPr>
+              <w:spacing w:line="276" w:lineRule="auto"/>
+              <w:jc w:val="center"/>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+            </w:pPr>
+            
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+              <w:t>Sinh viên thực hiện</w:t>
+            </w:r>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2323" w:type="dxa"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="00184E21">
+            <w:pPr>
+              <w:spacing w:line="276" w:lineRule="auto"/>
+              <w:jc w:val="center"/>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+            </w:pPr>
+            
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+              <w:t>Lớp hành chính</w:t>
+            </w:r>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="0040589E" w:rsidRPr="0040589E" w:rsidTr="00184E21">
+        <w:trPr>
+          <w:trHeight w:val="426"/>
+          <w:jc w:val="center"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="563" w:type="dxa"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="00184E21">
+            <w:pPr>
+              <w:spacing w:line="276" w:lineRule="auto"/>
+              <w:jc w:val="center"/>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+              <w:t>1</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2071" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="00184E21">
+            <w:pPr>
+              <w:spacing w:line="276" w:lineRule="auto"/>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+            </w:pPr>
+            
+            <w:r>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+              <w:t>Mã sv1</w:t>
+            </w:r>
+            
+            
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3211" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="00184E21">
+            <w:pPr>
+              <w:spacing w:line="276" w:lineRule="auto"/>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+            </w:pPr>
+            
+            <w:r>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+              <w:t>Sinh viên 1</w:t>
+            </w:r>
+            
+            
+            
+            
+            
+            
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2323" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="00184E21">
+            <w:pPr>
+              <w:spacing w:line="276" w:lineRule="auto"/>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+              <w:t>……………….</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="0040589E" w:rsidRPr="0040589E" w:rsidTr="00184E21">
+        <w:trPr>
+          <w:trHeight w:val="426"/>
+          <w:jc w:val="center"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="563" w:type="dxa"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="00184E21">
+            <w:pPr>
+              <w:spacing w:line="276" w:lineRule="auto"/>
+              <w:jc w:val="center"/>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+              <w:t>2</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2071" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="00184E21">
+            <w:pPr>
+              <w:spacing w:line="276" w:lineRule="auto"/>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+            </w:pPr>
+            
+            <w:r>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+              <w:t>Mã sv2</w:t>
+            </w:r>
+            
+            
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3211" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="00184E21">
+            <w:pPr>
+              <w:spacing w:line="276" w:lineRule="auto"/>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+            </w:pPr>
+            
+            <w:r>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+              <w:t>Sinh viên 2</w:t>
+            </w:r>
+            
+            
+            
+            
+            
+            
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2323" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="00184E21">
+            <w:pPr>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+              <w:t>………………..</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="0040589E" w:rsidRPr="0040589E" w:rsidTr="00184E21">
+        <w:trPr>
+          <w:trHeight w:val="426"/>
+          <w:jc w:val="center"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="563" w:type="dxa"/>
+            <w:vAlign w:val="center"/>
+          </w:tcPr>
+          <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="00184E21">
+            <w:pPr>
+              <w:spacing w:line="276" w:lineRule="auto"/>
+              <w:jc w:val="center"/>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:b/>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+              <w:t>3</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2071" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="00184E21">
+            <w:pPr>
+              <w:spacing w:line="276" w:lineRule="auto"/>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+            </w:pPr>
+            
+            <w:r>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+              <w:t>Mã sv3</w:t>
+            </w:r>
+            
+            
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="3211" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="00184E21">
+            <w:pPr>
+              <w:spacing w:line="276" w:lineRule="auto"/>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+            </w:pPr>
+            
+            <w:r>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+              <w:t>Sinh viên 3</w:t>
+            </w:r>
+            
+            
+            
+            
+            
+            
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="2323" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w:rsidR="005A1DCF" w:rsidRPr="0040589E" w:rsidRDefault="005A1DCF" w:rsidP="00184E21">
+            <w:pPr>
+              <w:spacing w:line="276" w:lineRule="auto"/>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+            </w:pPr>
+            <w:r>
+              <w:rPr>
+                <w:color w:val="000000" w:themeColor="text1"/>
+                <w:sz w:val="26"/>
+                <w:szCs w:val="26"/>
+              </w:rPr>
+              <w:t>……………….</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p w:rsidR="00E843B4" w:rsidRDefault="00E843B4" w:rsidP="005A1DCF">
+      <w:pPr>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="30"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00E843B4" w:rsidRDefault="00E843B4" w:rsidP="00E843B4">
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="30"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00E843B4" w:rsidRDefault="00E843B4" w:rsidP="00E843B4">
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="30"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="0040589E" w:rsidRDefault="0040589E" w:rsidP="005A1DCF">
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:outlineLvl w:val="0"/>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="30"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="0040589E" w:rsidRDefault="0040589E" w:rsidP="005A1DCF">
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:outlineLvl w:val="0"/>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="30"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="0040589E" w:rsidRDefault="0040589E" w:rsidP="005A1DCF">
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:outlineLvl w:val="0"/>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="30"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00FC1832" w:rsidRDefault="005A1DCF" w:rsidP="005A1DCF">
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:outlineLvl w:val="0"/>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="30"/>
+        </w:rPr>
+      </w:pPr>
+      
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="30"/>
+        </w:rPr>
+        <w:t xml:space="preserve">Bắc Ninh </w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="30"/>
+        </w:rPr>
+        <w:t>–</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="30"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> 2026</w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p w:rsidR="00FE5A63" w:rsidRDefault="00FE5A63" w:rsidP="005A1DCF">
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:outlineLvl w:val="0"/>
+        <w:rPr>
+          <w:b/>
+          <w:bCs/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00EC5814">
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00EC5814">
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:jc w:val="center"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="32"/>
+        </w:rPr>
+        <w:lastRenderedPageBreak/>
+        <w:t xml:space="preserve">MỤC LỤC </w:t>
+      </w:r>
+    </w:p>
+    <w:sdt>
+      <w:sdtPr>
+        <w:rPr>
+          <w:rFonts w:eastAsia="Times New Roman" w:cstheme="minorBidi"/>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="auto"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="22"/>
+        </w:rPr>
+        <w:id w:val="1763176607"/>
+        <w:docPartObj>
+          <w:docPartGallery w:val="Table of Contents"/>
+          <w:docPartUnique/>
+        </w:docPartObj>
+      </w:sdtPr>
+      <w:sdtEndPr>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b w:val="0"/>
+          <w:bCs w:val="0"/>
+          <w:noProof/>
+          <w:sz w:val="24"/>
+          <w:szCs w:val="24"/>
+        </w:rPr>
+      </w:sdtEndPr>
+      <w:sdtContent>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOCHeading"/>
+          </w:pPr>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC1"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+          </w:pPr>
+          <w:r>
+            <w:rPr>
+              <w:bCs w:val="0"/>
+              <w:noProof w:val="0"/>
+            </w:rPr>
+            <w:fldChar w:fldCharType="begin"/>
+          </w:r>
+          <w:r>
+            <w:instrText xml:space="preserve"> TOC \o &quot;1-3&quot; \h \z \u </w:instrText>
+          </w:r>
+          <w:r>
+            <w:rPr>
+              <w:bCs w:val="0"/>
+              <w:noProof w:val="0"/>
+            </w:rPr>
+            <w:fldChar w:fldCharType="separate"/>
+          </w:r>
+          <w:hyperlink w:anchor="_Toc225951882" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+              </w:rPr>
+              <w:t>CHƯƠNG 1. TỔNG QUAN ĐỀ TÀI…</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951882 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>2</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951883" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>1.1Lý do chọn đề tài</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951883 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>2</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951884" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>1.2.Mục tiêu của đề tài</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951884 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>2</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951885" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>1.3.Đối tượng nghiên cứu</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951885 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>2</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951886" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>1.4.Phạm vi nghiên cứu</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951886 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>2</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951887" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>1.5.Phương pháp thực hiện</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951887 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>2</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951888" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>1.6.Công cụ và môi trường thực hiện</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951888 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>2</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951889" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>1.7.Cấu trúc báo cáo</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951889 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>2</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC1"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951890" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+              </w:rPr>
+              <w:t>CHƯƠNG 2. CƠ SỞ LÝ THUYẾT</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951890 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>3</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951891" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>2.1. Tổng quan về xử lý và phân tích dữ liệu</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951891 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>3</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951892" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>2.2. Các bước tiền xử lý dữ liệu</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951892 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>3</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951893" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>2.3. Cơ sở lý thuyết về thư viện sử dụng</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951893 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>3</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC3"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951894" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>2.3.1. NumPy</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951894 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>3</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC3"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951895" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>2.3.2. pandas</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951895 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>3</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC3"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951896" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>2.3.3. matplotlib và/hoặc seaborn</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951896 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>3</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951897" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>2.4. Các chỉ số và phương pháp phân tích sử dụng trong đề tài</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951897 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>3</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951898" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>2.5. Quy trình đề xuất cho bài toán</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951898 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>3</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC1"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951899" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+              </w:rPr>
+              <w:t>CHƯƠNG 3. THỰC NGHIỆM</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951899 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>4</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951900" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>3.1. Mô tả bài toán và dữ liệu thực nghiệm</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951900 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>4</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951901" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>3.2. Phân tích và khảo sát dữ liệu ban đầu</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951901 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>4</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951902" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>3.3. Tiền xử lý dữ liệu</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951902 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>4</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951903" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>3.4. Trực quan hóa dữ liệu</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951903 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>4</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951904" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>3.5. Phân tích dữ liệu /Xây dựng mô hình</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951904 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>4</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951905" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>3.6. Kết quả thực nghiệm</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951905 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>4</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951906" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>3.7. Đánh giá</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951906 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>4</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC1"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951907" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+              </w:rPr>
+              <w:t>KẾT LUẬN</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951907 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>5</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951908" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>Kết quả đạt được</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951908 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>5</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951909" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>Hạn chế</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951909 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>5</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC2"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+            <w:rPr>
+              <w:noProof/>
+            </w:rPr>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951910" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+                <w:noProof/>
+              </w:rPr>
+              <w:t>Hướng phát triển</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:noProof/>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951910 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>5</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC1"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951911" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+              </w:rPr>
+              <w:t>TÀI LIỆU THAM KHẢO</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951911 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>6</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:pPr>
+            <w:pStyle w:val="TOC1"/>
+            <w:tabs>
+              <w:tab w:val="right" w:leader="dot" w:pos="9395"/>
+            </w:tabs>
+          </w:pPr>
+          <w:hyperlink w:anchor="_Toc225951912" w:history="1">
+            <w:r>
+              <w:rPr>
+                <w:rStyle w:val="Hyperlink"/>
+                <w:rFonts w:eastAsiaTheme="majorEastAsia"/>
+              </w:rPr>
+              <w:t>PHỤ LỤC</w:t>
+            </w:r>
+            <w:r>
+              <w:rPr>
+                <w:webHidden/>
+              </w:rPr>
+              <w:tab/>
+            <w:fldChar w:fldCharType="begin"/><w:instrText xml:space="preserve"> PAGEREF _Toc225951912 \h </w:instrText><w:fldChar w:fldCharType="separate"/><w:t>7</w:t><w:fldChar w:fldCharType="end"/></w:r>
+            
+            
+            
+            
+            
+            
+          </w:hyperlink>
+        </w:p>
+        <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+          <w:r>
+            <w:rPr>
+              <w:b/>
+              <w:bCs/>
+              <w:noProof/>
+            </w:rPr>
+            <w:fldChar w:fldCharType="end"/>
+          </w:r>
+        </w:p>
+      </w:sdtContent>
+    </w:sdt>
+    <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:br w:type="page"/>
+      </w:r>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="0" w:name="_Toc225951882"/>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+        <w:lastRenderedPageBreak/>
+        <w:t>CHƯƠNG 1. TỔNG QUAN ĐỀ TÀI…</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="0"/>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="1" w:name="_Toc225951883"/>
+      <w:r>
+        <w:rPr>
+          <w:b w:val="0"/>
+          <w:bCs w:val="0"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>1.</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>1. Lý do chọn đề tài</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="1"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="ListParagraph"/>
+        <w:spacing w:after="20"/>
+        <w:ind w:left="0"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="2" w:name="_Toc225951884"/>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>1.2. Mục tiêu của đề tài</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="2"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="ListParagraph"/>
+        <w:ind w:left="0"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="ListParagraph"/>
+        <w:spacing w:after="20"/>
+        <w:ind w:left="0"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="3" w:name="_Toc225951885"/>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>1.3. Đối tượng nghiên cứu</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="3"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="ListParagraph"/>
+        <w:spacing w:after="20"/>
+        <w:ind w:left="0"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="4" w:name="_Toc225951886"/>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>1.4. Phạm vi nghiên cứu</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="4"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="ListParagraph"/>
+        <w:ind w:left="0"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="ListParagraph"/>
+        <w:spacing w:after="20"/>
+        <w:ind w:left="0"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="5" w:name="_Toc225951887"/>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>1.5. Phương pháp thực hiện</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="5"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="ListParagraph"/>
+        <w:spacing w:after="20"/>
+        <w:ind w:left="0"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="6" w:name="_Toc225951888"/>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>1.6. Công cụ và môi trường thực hiện</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="6"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="ListParagraph"/>
+        <w:ind w:left="0"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="ListParagraph"/>
+        <w:spacing w:after="20"/>
+        <w:ind w:left="0"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="7" w:name="_Toc225951889"/>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>1.7. Cấu trúc báo cáo</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="7"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:br w:type="page"/>
+      </w:r>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:ind w:left="454"/>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading1"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="8" w:name="_Toc225951890"/>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+        <w:t>CHƯƠNG 2. CƠ SỞ LÝ THUYẾT</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="8"/>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812"/>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="9" w:name="_Toc225951891"/>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>2</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>.1. Tổng quan về xử lý và phân tích dữ liệu</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="9"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="10" w:name="_Toc225951892"/>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>2.2. Các bước tiền xử lý dữ liệu</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="10"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="11" w:name="_Toc225951893"/>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>2.3. Cơ sở lý thuyết về thư viện sử dụng</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="11"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading3"/>
+        <w:ind w:left="450"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="12" w:name="_Toc225951894"/>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>2.3.1. NumPy</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="12"/>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:ind w:left="450"/>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading3"/>
+        <w:ind w:left="450"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="13" w:name="_Toc225951895"/>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>2.3.2. pandas</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="13"/>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:ind w:left="450"/>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading3"/>
+        <w:ind w:left="450"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="14" w:name="_Toc225951896"/>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>2.3.3. matplotlib và/hoặc seaborn</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="14"/>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="15" w:name="_Toc225951897"/>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>2.4. Các chỉ số và phương pháp phân tích sử dụng trong đề tài</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="15"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="16" w:name="_Toc225951898"/>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>2.5. Quy trình đề xuất cho bài toán</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="16"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:br w:type="page"/>
+      </w:r>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:ind w:left="454"/>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading1"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="17" w:name="_Toc225951899"/>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+        <w:t>CHƯƠNG 3. THỰC NGHIỆM</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="17"/>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812"/>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="18" w:name="_Toc225951900"/>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>3.1. Mô tả bài toán và dữ liệu thực nghiệm</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="18"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="19" w:name="_Toc225951901"/>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>3.2. Phân tích và khảo sát dữ liệu ban đầu</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="19"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="20" w:name="_Toc225951902"/>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>3.3. Tiền xử lý dữ liệu</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="20"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="21" w:name="_Toc225951903"/>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>3.4. Trực quan hóa dữ liệu</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="21"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="22" w:name="_Toc225951904"/>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>3.5. Phân tích dữ liệu /Xây dựng mô hình</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="22"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="23" w:name="_Toc225951905"/>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>3.6. Kết quả thực nghiệm</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="23"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="24" w:name="_Toc225951906"/>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>3.7. Đánh giá</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="24"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:r>
+        <w:br w:type="page"/>
+      </w:r>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:ind w:left="454"/>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading1"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="25" w:name="_Toc225951907"/>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+        <w:t>KẾT LUẬN</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="25"/>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812"/>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="26" w:name="_Toc225951908"/>
+      
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>Kết quả đạt được</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="26"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="27" w:name="_Toc225951909"/>
+      
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>Hạn chế</w:t>
+      </w:r>
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="27"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+        <w:ind w:left="0"/>
+        <w:jc w:val="left"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="28" w:name="_Toc225951910"/>
+      
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>Hướng phát triển</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:bookmarkEnd w:id="28"/>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:after="20"/>
+        <w:ind w:left="454"/>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:br w:type="page"/>
+      </w:r>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading1"/>
+        <w:spacing w:before="120" w:after="120" w:line="360" w:lineRule="auto"/>
+        <w:jc w:val="center"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+          <w:lang w:val="vi-VN"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="29" w:name="_Toc202195361"/>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+        <w:lastRenderedPageBreak/>
+        <w:t xml:space="preserve">TÀI LIỆU </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+          <w:lang w:val="vi-VN"/>
+        </w:rPr>
+        <w:t>THAM KHẢO</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="29"/>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="0097653F" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:rPr>
+          <w:i/>
+          <w:iCs/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:i/>
+          <w:iCs/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>(Viết theo mẫu dưới đây)</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="0097653F" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:before="120" w:after="120" w:line="360" w:lineRule="auto"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>Sách:</w:t>
+      </w:r>
+      
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="0097653F" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:before="120" w:after="120" w:line="360" w:lineRule="auto"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+        </w:rPr>
+        <w:t>[1] Calfee, R. C., &amp; Valencia, R. R. (1991).</w:t>
+      </w:r>
+      
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="apple-converted-space"/>
+          <w:rFonts w:eastAsia="PMingLiU"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+        </w:rPr>
+        <w:t> </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="Emphasis"/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+        </w:rPr>
+        <w:t>APA guide to preparing manuscripts for journal publication</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+        </w:rPr>
+        <w:t>. Washington, DC: American Psychological Association.</w:t>
+      <w:tab/></w:r>
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="0097653F" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:before="120" w:after="120" w:line="360" w:lineRule="auto"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+        </w:rPr>
+        <w:t xml:space="preserve">[2] Đinh Văn Đức (2001). </w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:i/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+        </w:rPr>
+        <w:t>Ngữ pháp tiếng Việt – Từ loại</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+        </w:rPr>
+        <w:t>. Hà Nội: Nxb Đại học Quốc gia Hà Nội.</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="0097653F" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:before="120" w:after="120" w:line="360" w:lineRule="auto"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:b/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+        </w:rPr>
+        <w:t xml:space="preserve">[3] Nguyễn Thiện Giáp (2008). </w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:i/>
+          <w:color w:val="000000"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+        </w:rPr>
+        <w:t>Giáo trình Ngôn ngữ học</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:color w:val="000000"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:shd w:val="clear" w:color="auto" w:fill="FFFFFF"/>
+        </w:rPr>
+        <w:t>. Hà Nội: Nxb Đại học Quốc gia Hà Nội.</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="0097653F" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:before="120" w:after="120" w:line="360" w:lineRule="auto"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>[4]....</w:t>
+      </w:r>
+      
+      
+      
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="0097653F" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:before="120" w:after="120" w:line="360" w:lineRule="auto"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>Tài liệu truy cập trên mạng:</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="0097653F" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:before="120" w:after="120" w:line="360" w:lineRule="auto"/>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t xml:space="preserve">[5]An Ngọc (2013). </w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:i/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>Nghề biên - phiên dịch thiếu chuẩn mực nghề nghiệp</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t xml:space="preserve">, </w:t>
+      </w:r>
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="MS Mincho"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>truy cập ngày 12/11/2023 từ trang web</w:t>
+      </w:r>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+      <w:hyperlink r:id="rId9" w:history="1">
+        <w:r>
+          <w:rPr>
+            <w:rStyle w:val="Hyperlink"/>
+            <w:sz w:val="26"/>
+            <w:szCs w:val="26"/>
+          </w:rPr>
+          <w:t>http://www.vietnamplus.vn/nghe-bienphien-dich-thieu-chuan-muc-nghe-nghiep/234990.vnp</w:t>
+        </w:r>
+      </w:hyperlink>
+      <w:r>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="0097653F" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:jc w:val="both"/>
+        <w:rPr>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:lang w:val="vi-VN"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="MS Mincho"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t xml:space="preserve">[6] </w:t>
+      </w:r>
+      
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="MS Mincho"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:lang w:val="vi-VN"/>
+        </w:rPr>
+        <w:t xml:space="preserve">Čepon, S. (2005). </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="MS Mincho"/>
+          <w:i/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:lang w:val="vi-VN"/>
+        </w:rPr>
+        <w:t>Business  English  in  practical  terms</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="MS Mincho"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:lang w:val="vi-VN"/>
+        </w:rPr>
+        <w:t xml:space="preserve">.  Retrieved  </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="MS Mincho"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>December</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="MS Mincho"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:lang w:val="vi-VN"/>
+        </w:rPr>
+        <w:t xml:space="preserve">  </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="MS Mincho"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>1</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="MS Mincho"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:lang w:val="vi-VN"/>
+        </w:rPr>
+        <w:t>,  201</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="MS Mincho"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t>5</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="MS Mincho"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+          <w:lang w:val="vi-VN"/>
+        </w:rPr>
+        <w:t xml:space="preserve">  from</w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:eastAsia="MS Mincho"/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+        <w:t xml:space="preserve"> </w:t>
+      </w:r>
+      <w:hyperlink r:id="rId10" w:history="1">
+        <w:r>
+          <w:rPr>
+            <w:rStyle w:val="Hyperlink"/>
+            <w:rFonts w:eastAsia="MS Mincho"/>
+            <w:sz w:val="26"/>
+            <w:szCs w:val="26"/>
+          </w:rPr>
+          <w:t>http://espeap.junis.ni.ac.rs/index.php/espeap/article/view/165/100</w:t>
+        </w:r>
+      </w:hyperlink>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812"/>
+    <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+        </w:rPr>
+        <w:br w:type="page"/>
+      </w:r>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:spacing w:before="80" w:after="40"/>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00D34812" w:rsidRPr="00D34812" w:rsidRDefault="00D34812" w:rsidP="00D34812">
+      <w:pPr>
+        <w:pStyle w:val="Heading1"/>
+        <w:jc w:val="center"/>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="30" w:name="_Toc225951912"/>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/>
+          <w:b/>
+          <w:color w:val="000000" w:themeColor="text1"/>
+          <w:sz w:val="28"/>
+          <w:szCs w:val="28"/>
+        </w:rPr>
+        <w:t>PHỤ LỤC</w:t>
+      </w:r>
+      <w:bookmarkEnd w:id="30"/>
+    </w:p>
+    <w:p w:rsidR="00EC5814" w:rsidRPr="0097653F" w:rsidRDefault="00EC5814" w:rsidP="00EC5814">
+      <w:pPr>
+        <w:rPr>
+          <w:b/>
+          <w:sz w:val="26"/>
+          <w:szCs w:val="26"/>
+        </w:rPr>
+      </w:pPr>
+    </w:p>
+    <w:p w:rsidR="00FE5A63" w:rsidRPr="005A1DCF" w:rsidRDefault="00FE5A63" w:rsidP="00EC5814">
+      <w:pPr>
+        <w:jc w:val="center"/>
+        <w:outlineLvl w:val="0"/>
+        <w:rPr>
+          <w:b/>
+          <w:bCs/>
+        </w:rPr>
+      </w:pPr>
+      <w:bookmarkStart w:id="31" w:name="_GoBack"/>
+      <w:bookmarkEnd w:id="31"/>
+    </w:p>
+    <w:sectPr w:rsidR="00FE5A63" w:rsidRPr="005A1DCF" w:rsidSect="00133D7C">
+      <w:headerReference w:type="default" r:id="rId11"/>
+      <w:footerReference w:type="default" r:id="rId12"/>
+      <w:pgSz w:w="11907" w:h="16840" w:code="9"/>
+      <w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1418" w:header="567" w:footer="567" w:gutter="0"/>
+      <w:pgBorders w:zOrder="back" w:display="firstPage">
+        <w:top w:val="thickThinSmallGap" w:sz="24" w:space="5" w:color="auto"/>
+        <w:left w:val="thickThinSmallGap" w:sz="24" w:space="5" w:color="auto"/>
+        <w:bottom w:val="thickThinSmallGap" w:sz="24" w:space="5" w:color="auto"/>
+        <w:right w:val="thickThinSmallGap" w:sz="24" w:space="5" w:color="auto"/>
+      </w:pgBorders>
+      <w:cols w:space="720"/>
+      <w:docGrid w:linePitch="360"/>
+    </w:sectPr>
+  </w:body>
+</w:document>
